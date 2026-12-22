@@ -27,7 +27,7 @@ final class Queue
                 WHERE (status = 'pending' AND available_at <= :now_pending)
                    OR (status = 'running' AND lease_until <= :now_running)
                 ORDER BY priority DESC, available_at ASC, id ASC
-                LIMIT 
+                LIMIT 1
          )
         RETURNING *
         SQL;
