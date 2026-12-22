@@ -1,4 +1,4 @@
-# walq
+# WALq By. Doruk D. Inan
 
 `walq` is a durable job queue built on SQLite. It uses WAL mode, `BEGIN IMMEDIATE`, exponential backoff with jitter and fencing tokens so writers survive high contention without `SQLITE_BUSY` failures. It needs no Redis or RabbitMQ; PHP and SQLite are enough.
 
