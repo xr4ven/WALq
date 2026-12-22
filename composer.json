@@ -1,0 +1,20 @@
+{
+    "name": "xr4ven/walq",
+    "description": "SQLite-backed job queue that survives write contention with WAL, BEGIN IMMEDIATE, retry backoff and fencing tokens.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "SqliteAntilockQueue\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/QueueTest.php",
+        "benchmark": "php benchmarks/stress.php"
+    }
+}

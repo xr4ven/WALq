@@ -1,0 +1,6 @@
+/vendor/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite.lock
+.phpunit.result.cache
