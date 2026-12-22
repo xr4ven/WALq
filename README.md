@@ -8,12 +8,8 @@
 - `ext-pdo` and `ext-pdo_sqlite`
 - SQLite 3.35 or newer (for `UPDATE ... RETURNING`)
 
+
 ## Download and install
-
-The URLs below are placeholders. Replace `<user>` with the GitHub account that hosts the repository. The ZIP links assume the repository is named `walq` and its default branch is `main`; the archive extracts to the `walq-main` folder.
-
-### Git
-
 Run in cmd or PowerShell:
 
 ```bat
@@ -26,7 +22,7 @@ cd walq
 Download the ZIP with `curl.exe` and extract it with `tar.exe` (included in Windows 10 1803 and newer):
 
 ```bat
-curl.exe -L -o walq.zip https://github.com/<user>/walq/archive/refs/heads/main.zip
+curl.exe -L -o walq.zip https://github.com/xr4ven/walq/archive/refs/heads/main.zip
 tar -xf walq.zip
 cd walq-main
 ```
@@ -43,7 +39,7 @@ cd walq-main
 Download with `Invoke-WebRequest` and extract with `Expand-Archive`:
 
 ```powershell
-Invoke-WebRequest -Uri "https://github.com/<user>/walq/archive/refs/heads/main.zip" -OutFile "walq.zip"
+Invoke-WebRequest -Uri "https://github.com/xr4ven/walq/archive/refs/heads/main.zip" -OutFile "walq.zip"
 Expand-Archive -Path ".\walq.zip" -DestinationPath "."
 cd .\walq-main
 ```
@@ -51,7 +47,7 @@ cd .\walq-main
 Or download with `curl.exe` from PowerShell:
 
 ```powershell
-curl.exe -L -o walq.zip https://github.com/<user>/walq/archive/refs/heads/main.zip
+curl.exe -L -o walq.zip https://github.com/xr4ven/walq/archive/refs/heads/main.zip
 Expand-Archive -Path ".\walq.zip" -DestinationPath "."
 cd .\walq-main
 ```
