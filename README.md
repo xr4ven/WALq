@@ -13,7 +13,7 @@
 Run in cmd or PowerShell:
 
 ```bat
-git clone https://github.com/<user>/walq
+git clone https://github.com/xr4ven/walq
 cd walq
 ```
 
